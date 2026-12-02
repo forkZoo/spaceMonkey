@@ -1,8 +1,8 @@
 {
-  "dna_hash": "7c787cd29ad97d59",
+  "dna_hash": "f7f4cb71d6529be6",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 199,
+  "mutation_count": 201,
   "rarity_score": 70.0,
   "parent_id": null,
   "traits": {
@@ -23,7 +23,7 @@
       "rarity": "legendary"
     },
     "background": {
-      "value": "multiverse",
+      "value": "dimension_rift",
       "rarity": "legendary"
     },
     "special": {
@@ -31,5 +31,5 @@
       "rarity": "common"
     }
   },
-  "last_updated": "2026-12-01T15:28:00.468690"
+  "last_updated": "2026-12-02T21:04:19.804892"
 }
