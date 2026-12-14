@@ -1,13 +1,13 @@
 {
-  "dna_hash": "b733a8d128f544a8",
+  "dna_hash": "34efe27e49b52494",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 205,
+  "mutation_count": 206,
   "rarity_score": 70.0,
   "parent_id": null,
   "traits": {
     "body_color": {
-      "value": "galaxy",
+      "value": "crystal",
       "rarity": "legendary"
     },
     "face_expression": {
@@ -31,5 +31,5 @@
       "rarity": "common"
     }
   },
-  "last_updated": "2026-12-13T12:52:47.432664"
+  "last_updated": "2026-12-14T13:31:01.012635"
 }
