@@ -1,19 +1,19 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "34efe27e49b52494",
-  "mutation_count": 208,
+  "dna_hash": "253245f91e66f3ad",
+  "mutation_count": 211,
   "birth_timestamp": 959191,
   "traits": {
     "body_color": {
-      "value": "crystal",
+      "value": "holographic",
       "rarity": "legendary",
-      "gene_sequence": "5713892a"
+      "gene_sequence": "56baee19"
     },
     "face_expression": {
-      "value": "happy",
+      "value": "sleepy",
       "rarity": "common",
-      "gene_sequence": "84ed1537"
+      "gene_sequence": "399185f3"
     },
     "accessory": {
       "value": "wings",
