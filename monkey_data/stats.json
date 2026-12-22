@@ -1,8 +1,8 @@
 {
-  "dna_hash": "9f926b3a4551372b",
+  "dna_hash": "49e1c091e5852b73",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 213,
+  "mutation_count": 214,
   "rarity_score": 70.0,
   "parent_id": null,
   "traits": {
@@ -15,7 +15,7 @@
       "rarity": "common"
     },
     "accessory": {
-      "value": "wings",
+      "value": "diamond_chain",
       "rarity": "legendary"
     },
     "pattern": {
@@ -31,5 +31,5 @@
       "rarity": "common"
     }
   },
-  "last_updated": "2026-12-21T04:57:58.617158"
+  "last_updated": "2026-12-22T06:15:54.049403"
 }
