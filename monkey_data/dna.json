@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "49e1c091e5852b73",
-  "mutation_count": 214,
+  "dna_hash": "5bd35232d1f3b33d",
+  "mutation_count": 215,
   "birth_timestamp": 959191,
   "traits": {
     "body_color": {
@@ -31,10 +31,10 @@
       "gene_sequence": "574fa46a"
     },
     "special": {
-      "value": "none",
-      "rarity": "common",
-      "gene_sequence": "9f7c3055"
+      "value": "glow",
+      "rarity": "uncommon",
+      "gene_sequence": "0903c0f5"
     }
   },
-  "rarity_score": 70.0
+  "rarity_score": 71.66666666666667
 }
